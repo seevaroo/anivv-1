@@ -53,5 +53,30 @@ Buka `script.js` pada bagian `CONFIG`:
 
 ---
 
-## Catatan Privasi
+## Alur Aplikasi (Flowchart)
+
+```mermaid
+flowchart TD
+    A["Buka index.html"] --> B["Layar Gembok (Welcome Screen)"]
+    B --> C{"Masukkan Sandi (Numpad / Keyboard)"}
+    C -- "Salah" --> D["Animasi Goyang & Coba Lagi"]
+    D --> C
+    C -- "Benar" --> E["Gembok Terbuka + Kelopak & Sparkle"]
+    E --> F["Scrapbook 20 Halaman (3D Page Curl)"]
+    F --> G["Slide 1-16: Cerita, Foto, Kalender & Stiker"]
+    F --> H["Slide 17: Vinyl Player (MP3 / Kotak Musik)"]
+    F --> I["Slide 18: Surat & Doodle Kelinci"]
+    F --> J["Slide 19: Tiup Lilin (Mikrofon / Klik Api)"]
+    J --> K["Asap Putih + Konfeti + Pesan Harapan"]
+    F --> L["Slide 20: Kolase Hati & Tombol Tutup Buku"]
+    L --> M["Sampul Belakang (Year One)"]
+    M -- "Buka Lagi" --> B
+```
+
+---
+
+## Catatan Privasi & Hak Cipta
 Foto pribadi di `assets/images/`, `assets/slide20/`, serta file audio di `music/` diabaikan oleh `.gitignore` sehingga tidak ikut ter-upload ke GitHub—tampilan di GitHub akan otomatis menampilkan *placeholder* kosong sebagai template.
+
+© 2026 **Alvaro Raka Pratama (`seevaroo`)**. Hak cipta dilindungi. Dibuat untuk keperluan pribadi dan dapat digunakan sebagai referensi/template.
+
