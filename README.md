@@ -78,5 +78,6 @@ flowchart TD
 ## Catatan Privasi & Hak Cipta
 Foto pribadi di `assets/images/`, `assets/slide20/`, serta file audio di `music/` diabaikan oleh `.gitignore` sehingga tidak ikut ter-upload ke GitHub—tampilan di GitHub akan otomatis menampilkan *placeholder* kosong sebagai template.
 
-© 2026 **Alvaro Raka Pratama (`seevaroo`)**. Dibuat untuk keperluan pribadi dan kalau ingin menggunakannya harus membayar seharga 50rb
+© 2026 **Alvaro Raka Pratama (`seevaroo`)**. 
+Dibuat untuk keperluan pribadi dan jika ingin menggunakan template ini harus izin terlebih dahulu melalui profil github saya.
 
