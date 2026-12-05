@@ -75,9 +75,31 @@ flowchart TD
 
 ---
 
-## Catatan Privasi & Hak Cipta
-Foto pribadi di `assets/images/`, `assets/slide20/`, serta file audio di `music/` diabaikan oleh `.gitignore` sehingga tidak ikut ter-upload ke GitHub—tampilan di GitHub akan otomatis menampilkan *placeholder* kosong sebagai template.
+## Hak Cipta & Lisensi Penggunaan (Copyright & License)
 
-© 2026 **Alvaro Raka Pratama (`seevaroo`)**. 
-Dibuat untuk keperluan pribadi dan jika ingin menggunakan template ini harus izin terlebih dahulu melalui profil github saya.
+**Hak Cipta © 2026 Alvaro Raka Pratama (`seevaroo`). Seluruh hak cipta dilindungi undang-undang.**
+
+Kode sumber dalam repositori ini dipublikasikan hanya untuk tujuan peninjauan (*viewing*). Anda **tidak diperkenankan** menyalin, memodifikasi, mendistribusikan, meng-hosting ulang, atau menggunakan kode ini untuk keperluan pribadi maupun komersial tanpa izin tertulis dari pemilik hak cipta.
+
+### Lisensi Komersial / Penggunaan
+Untuk mendapatkan izin resmi menggunakan *source code* ini, dikenakan biaya lisensi sebesar **Rp50.000**.
+
+**Ketentuan setelah pembayaran:**
+* **Diperbolehkan:** Menggunakan kode untuk 1 proyek pribadi dan memodifikasi tampilan/fitur sesuai kebutuhan proyek tersebut.
+* **Dilarang:** Menjual kembali *source code* mentah ini, membagikannya secara gratis ke publik, atau mengklaimnya sebagai karya sendiri.
+
+### Cara Mendapatkan Lisensi
+1. Lakukan pembayaran sebesar **Rp50.000** melalui kode QRIS di bawah ini:
+
+<p align="center">
+  <img src="./qr_ID1026632472795_05.11.26_1793845832_1793845832834.jpeg" alt="QRIS Pembayaran Lisensi" width="250"/>
+</p>
+
+2. Kirimkan bukti pembayaran beserta username GitHub Anda melalui salah satu kontak berikut:
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285772029835)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/seevaroo)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvarorkpratama@gmail.com)
+3. Anda akan menerima konfirmasi resmi dan izin penggunaan setelah pembayaran diverifikasi.
+
 
